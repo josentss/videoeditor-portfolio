@@ -1,0 +1,60 @@
+{
+  "nav": {
+    "services": "Servicios",
+    "portfolio": "Portafolio",
+    "about": "Sobre mí",
+    "contact": "Contacto",
+    "cta": "Hablemos"
+  },
+  "hero": {
+    "roles": "Editor · CapCut · Contenido Vertical",
+    "tagline": "Reels que enganchan. Videos verticales que convierten.",
+    "subtitle": "Edición de formatos cortos con alto enganche, trabajando de la mano contigo.",
+    "ctaPrimary": "Ver servicios",
+    "ctaSecondary": "Contactar"
+  },
+  "services": {
+    "title": "Servicios",
+    "subtitle": "Paquetes claros para que elijas según tu necesidad",
+    "basic": {
+      "name": "Básica",
+      "price": "$12 – $15",
+      "desc": "Edición limpia de 1 Reel/Short (hasta 45s). Cortes precisos, subtítulos básicos, música o trending audio y corrección de color simple. Entrega rápida."
+    },
+    "intermediate": {
+      "name": "Intermedia",
+      "price": "$20 – $25",
+      "desc": "Todo lo de Básica + zooms dinámicos, texto animado, transiciones elaboradas, overlays y mayor atención al ritmo de retención. Ideal para marca personal."
+    },
+    "advanced": {
+      "name": "Avanzada",
+      "price": "$30 – $40",
+      "desc": "Edición premium completa: estructura hook + desarrollo + CTA, subtítulos estilizados, motion graphics ligeros, color grading trabajado y feedback ilimitado durante el proceso."
+    },
+    "cta": "Quiero este paquete"
+  },
+  "about": {
+    "title": "Sobre mí",
+    "heading": "¿Quién soy?",
+    "p1": "Especializado en formatos cortos de alto enganche (Reels, TikTok y Shorts). Manejo impecable de videos verticales 9:16 y trabajo de la mano contigo para que el resultado final se sienta 100% alineado con tu marca y estilo.",
+    "p2": "Dominio total de CapCut, ritmo ágil, subtítulos potentes y atención directa en cada proyecto. Mi objetivo es simple: que tu contenido no solo se vea profesional, sino que retenga y convierta.",
+    "skillsTitle": "Habilidades y detalles",
+    "skills": ["CapCut (dominio total)", "Contenido vertical 9:16", "Ritmo y retención", "Subtítulos potentes", "Atención directa al cliente"]
+  },
+  "portfolio": {
+    "title": "Portafolio",
+    "subtitle": "Algunos de mis trabajos",
+    "comingSoon": "Pronto subiré mis mejores proyectos aquí. Mientras tanto, contáctame y te muestro ejemplos por Discord o WhatsApp."
+  },
+  "contact": {
+    "title": "Hablemos",
+    "subtitle": "¿Listo para elevar tu contenido vertical?",
+    "discord": "Discord",
+    "instagram": "Instagram",
+    "whatsapp": "WhatsApp",
+    "message": "Escríbeme y empezamos."
+  },
+  "footer": {
+    "rights": "© 2026 Jorsh. Todos los derechos reservados."
+  }
+}

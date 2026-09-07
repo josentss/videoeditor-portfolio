@@ -1,0 +1,60 @@
+{
+  "nav": {
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "about": "About",
+    "contact": "Contact",
+    "cta": "Let's talk"
+  },
+  "hero": {
+    "roles": "Editor · CapCut · Vertical Content",
+    "tagline": "Reels that hook. Vertical videos that convert.",
+    "subtitle": "Short-form editing with high engagement, working hand-in-hand with you.",
+    "ctaPrimary": "View services",
+    "ctaSecondary": "Contact"
+  },
+  "services": {
+    "title": "Services",
+    "subtitle": "Clear packages so you can choose what fits your needs",
+    "basic": {
+      "name": "Basic",
+      "price": "$12 – $15",
+      "desc": "Clean edit of 1 Reel/Short (up to 45s). Precise cuts, basic captions, music or trending audio and simple color correction. Fast delivery."
+    },
+    "intermediate": {
+      "name": "Intermediate",
+      "price": "$20 – $25",
+      "desc": "Everything in Basic + dynamic zooms, animated text, polished transitions, overlays and stronger focus on retention pacing. Ideal for personal brands."
+    },
+    "advanced": {
+      "name": "Advanced",
+      "price": "$30 – $40",
+      "desc": "Full premium edit: hook + development + CTA structure, styled captions, light motion graphics, refined color grading and unlimited feedback during the process."
+    },
+    "cta": "I want this package"
+  },
+  "about": {
+    "title": "About me",
+    "heading": "Who am I?",
+    "p1": "Specialized in high-engagement short-form content (Reels, TikTok & Shorts). Expert handling of vertical 9:16 videos and close collaboration with you so the final result feels 100% aligned with your brand and style.",
+    "p2": "Full CapCut mastery, sharp pacing, strong captions and direct communication on every project. My goal is simple: make your content not only look professional, but actually retain and convert.",
+    "skillsTitle": "Skills & Tools",
+    "skills": ["CapCut (full mastery)", "Vertical 9:16 content", "Pacing & retention", "Powerful captions", "Direct client communication"]
+  },
+  "portfolio": {
+    "title": "Portfolio",
+    "subtitle": "Some of my work",
+    "comingSoon": "I'll upload my best projects here soon. In the meantime, contact me and I'll show you examples via Discord or WhatsApp."
+  },
+  "contact": {
+    "title": "Let's talk",
+    "subtitle": "Ready to elevate your vertical content?",
+    "discord": "Discord",
+    "instagram": "Instagram",
+    "whatsapp": "WhatsApp",
+    "message": "Message me and let's get started."
+  },
+  "footer": {
+    "rights": "© 2026 Jorsh. All rights reserved."
+  }
+}
