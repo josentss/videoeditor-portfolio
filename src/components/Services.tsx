@@ -34,24 +34,24 @@ export function Services() {
       key: 'basic',
       name: t('single.basic.name'),
       price: t('single.basic.price'),
-      desc: t('single.basic.desc'),
       range: null as string | null,
+      points: t.raw('single.basic.points') as string[],
       featured: false,
     },
     {
       key: 'intermediate',
       name: t('single.intermediate.name'),
       price: t('single.intermediate.price'),
-      desc: t('single.intermediate.desc'),
       range: null as string | null,
+      points: t.raw('single.intermediate.points') as string[],
       featured: true,
     },
     {
       key: 'advanced',
       name: t('single.advanced.name'),
       price: t('single.advanced.price'),
-      desc: t('single.advanced.desc'),
       range: null as string | null,
+      points: t.raw('single.advanced.points') as string[],
       featured: false,
     },
   ];
@@ -62,7 +62,7 @@ export function Services() {
       name: t('packs.starter.name'),
       price: t('packs.starter.price'),
       range: t('packs.starter.range'),
-      desc: t('packs.starter.desc'),
+      points: t.raw('packs.starter.points') as string[],
       featured: false,
     },
     {
@@ -70,7 +70,7 @@ export function Services() {
       name: t('packs.growth.name'),
       price: t('packs.growth.price'),
       range: t('packs.growth.range'),
-      desc: t('packs.growth.desc'),
+      points: t.raw('packs.growth.points') as string[],
       featured: true,
     },
     {
@@ -78,7 +78,7 @@ export function Services() {
       name: t('packs.scale.name'),
       price: t('packs.scale.price'),
       range: t('packs.scale.range'),
-      desc: t('packs.scale.desc'),
+      points: t.raw('packs.scale.points') as string[],
       featured: false,
     },
   ];
@@ -88,7 +88,6 @@ export function Services() {
   return (
     <section id="services" className="py-24 sm:py-28 lg:py-32 px-4 sm:px-6 lg:px-8 relative">
       <div className="max-w-6xl mx-auto">
-        {/* Header */}
         <div className="grid lg:grid-cols-12 gap-8 lg:gap-12 mb-10 sm:mb-12">
           <motion.div
             initial={{ opacity: 0, x: -16 }}
@@ -125,9 +124,7 @@ export function Services() {
               type="button"
               onClick={() => setTab('single')}
               className={`relative px-5 sm:px-6 py-2.5 text-sm font-medium rounded-full transition-colors duration-300 ${
-                tab === 'single'
-                  ? 'text-foreground'
-                  : 'text-muted hover:text-foreground'
+                tab === 'single' ? 'text-foreground' : 'text-muted hover:text-foreground'
               }`}
             >
               {tab === 'single' && (
@@ -143,9 +140,7 @@ export function Services() {
               type="button"
               onClick={() => setTab('packs')}
               className={`relative px-5 sm:px-6 py-2.5 text-sm font-medium rounded-full transition-colors duration-300 ${
-                tab === 'packs'
-                  ? 'text-foreground'
-                  : 'text-muted hover:text-foreground'
+                tab === 'packs' ? 'text-foreground' : 'text-muted hover:text-foreground'
               }`}
             >
               {tab === 'packs' && (
@@ -177,7 +172,7 @@ export function Services() {
                 variants={item}
                 whileHover={{ y: -6 }}
                 transition={{ duration: 0.25 }}
-                className={`relative rounded-2xl p-6 sm:p-7 border transition-colors duration-300 ${
+                className={`relative flex flex-col rounded-2xl p-6 sm:p-7 border transition-colors duration-300 ${
                   pkg.featured
                     ? 'bg-card border-accent/35 shadow-[0_0_50px_-15px_rgba(139,107,42,0.3)]'
                     : 'bg-card/40 border-border hover:border-secondary/70'
@@ -188,16 +183,31 @@ export function Services() {
                     {t('popular')}
                   </span>
                 )}
+
                 <h3 className="font-display text-lg sm:text-xl font-semibold mb-1">
                   {pkg.name}
                 </h3>
+
                 {pkg.range && (
                   <p className="text-xs text-muted mb-2 tracking-wide">{pkg.range}</p>
                 )}
-                <p className="text-xl sm:text-2xl font-semibold text-accent mb-4 tracking-tight">
+
+                <p className="text-xl sm:text-2xl font-semibold text-accent mb-5 tracking-tight">
                   {pkg.price}
                 </p>
-                <p className="text-sm text-muted leading-relaxed mb-7">{pkg.desc}</p>
+
+                <ul className="space-y-2.5 mb-7 flex-1">
+                  {pkg.points.map((point) => (
+                    <li
+                      key={point}
+                      className="flex items-start gap-2.5 text-sm text-muted leading-snug"
+                    >
+                      <span className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-accent/80" />
+                      <span>{point}</span>
+                    </li>
+                  ))}
+                </ul>
+
                 <a
                   href="#contact"
                   className={`block text-center text-sm font-medium py-2.5 rounded-full transition-all duration-300 active:scale-[0.98] ${

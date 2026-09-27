@@ -24,37 +24,67 @@
       "basic": {
         "name": "Basic",
         "price": "$12 – $15",
-        "desc": "1 Reel/Short up to 45s. Clean cuts, basic captions, trending audio and simple color. Fast delivery."
+        "points": [
+          "1 Reel/Short up to 45s",
+          "Clean cuts and basic captions",
+          "Trending audio and simple color",
+          "Fast delivery"
+        ]
       },
       "intermediate": {
         "name": "Intermediate",
         "price": "$20 – $25",
-        "desc": "Everything in Basic + zooms, animated text, transitions and retention-focused pacing. Ideal for personal brands."
+        "points": [
+          "Everything in Basic included",
+          "Zooms and animated text",
+          "Transitions and retention pacing",
+          "Ideal for personal brands"
+        ]
       },
       "advanced": {
         "name": "Advanced",
         "price": "$30 – $40",
-        "desc": "Hook + development + CTA, styled captions, light motion, color grading and feedback during the process."
+        "points": [
+          "Hook + development + CTA structure",
+          "Styled captions and light motion",
+          "Refined color grading",
+          "Feedback during the process"
+        ]
       }
     },
     "packs": {
       "starter": {
-        "name": "Starter",
+        "name": "Essential",
         "price": "$140 – $200",
         "range": "10 – 15 reels",
-        "desc": "Ideal package to start posting consistently. Same quality standard as single videos, with a better price per piece."
+        "points": [
+          "Same standard as single videos",
+          "Better price per piece",
+          "Ideal to start posting consistently",
+          "Organized batch deliveries"
+        ]
       },
       "growth": {
-        "name": "Growth",
+        "name": "Momentum",
         "price": "$280 – $420",
         "range": "20 – 30 reels",
-        "desc": "The right balance of volume and quality. Perfect if you post several times a week and want to keep the pace."
+        "points": [
+          "Balance of volume and quality",
+          "Built for several posts per week",
+          "Stable editing workflow",
+          "Priority in the editing queue"
+        ]
       },
       "scale": {
-        "name": "Scale",
+        "name": "Volume",
         "price": "$400 – $600",
         "range": "40 – 60 reels",
-        "desc": "Maximum volume at the best cost per reel. Built for creators and brands that need content on an ongoing basis."
+        "points": [
+          "Maximum volume at best cost/reel",
+          "For growing creators and brands",
+          "Continuous content flow",
+          "Direct coordination of the full batch"
+        ]
       }
     }
   },
