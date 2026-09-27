@@ -15,31 +15,56 @@
   },
   "services": {
     "title": "Servicios",
-    "subtitle": "Paquetes claros para que elijas según tu necesidad",
-    "basic": {
-      "name": "Básica",
-      "price": "$12 – $15",
-      "desc": "Edición limpia de 1 Reel/Short (hasta 45s). Cortes precisos, subtítulos básicos, música o trending audio y corrección de color simple. Entrega rápida."
+    "subtitle": "Elige según lo que necesites: un video o un paquete completo.",
+    "tabSingle": "Video único",
+    "tabPacks": "Paquetes",
+    "popular": "Popular",
+    "cta": "Quiero este",
+    "single": {
+      "basic": {
+        "name": "Básica",
+        "price": "$12 – $15",
+        "desc": "1 Reel/Short de hasta 45s. Cortes limpios, subtítulos básicos, audio trending y color simple. Entrega rápida."
+      },
+      "intermediate": {
+        "name": "Intermedia",
+        "price": "$20 – $25",
+        "desc": "Todo lo de Básica + zooms, texto animado, transiciones y ritmo pensado para retención. Ideal para marca personal."
+      },
+      "advanced": {
+        "name": "Avanzada",
+        "price": "$30 – $40",
+        "desc": "Hook + desarrollo + CTA, subtítulos estilizados, motion ligero, color grading y feedback durante el proceso."
+      }
     },
-    "intermediate": {
-      "name": "Intermedia",
-      "price": "$20 – $25",
-      "desc": "Todo lo de Básica + zooms dinámicos, texto animado, transiciones elaboradas, overlays y mayor atención al ritmo de retención. Ideal para marca personal."
-    },
-    "advanced": {
-      "name": "Avanzada",
-      "price": "$30 – $40",
-      "desc": "Edición premium completa: estructura hook + desarrollo + CTA, subtítulos estilizados, motion graphics ligeros, color grading trabajado y feedback ilimitado durante el proceso."
-    },
-    "cta": "Quiero este paquete"
+    "packs": {
+      "starter": {
+        "name": "Starter",
+        "price": "$140 – $200",
+        "range": "10 – 15 reels",
+        "desc": "Paquete ideal para empezar con constancia. Mismo estándar de calidad que el video único, con mejor precio por pieza."
+      },
+      "growth": {
+        "name": "Growth",
+        "price": "$280 – $420",
+        "range": "20 – 30 reels",
+        "desc": "El equilibrio perfecto entre volumen y calidad. Ideal si publicas varias veces por semana y quieres mantener el ritmo."
+      },
+      "scale": {
+        "name": "Scale",
+        "price": "$400 – $600",
+        "range": "40 – 60 reels",
+        "desc": "Máximo volumen al mejor costo por reel. Pensado para creadores y marcas que necesitan contenido de forma continua."
+      }
+    }
   },
   "about": {
     "title": "Sobre mí",
     "heading": "¿Quién soy?",
     "p1": "Especializado en formatos cortos de alto enganche (Reels, TikTok y Shorts). Manejo impecable de videos verticales 9:16 y trabajo de la mano contigo para que el resultado final se sienta 100% alineado con tu marca y estilo.",
     "p2": "Dominio total de CapCut, ritmo ágil, subtítulos potentes y atención directa en cada proyecto. Mi objetivo es simple: que tu contenido no solo se vea profesional, sino que retenga y convierta.",
-    "skillsTitle": "Habilidades y detalles",
-    "skills": ["CapCut (dominio total)", "Contenido vertical 9:16", "Ritmo y retención", "Subtítulos potentes", "Atención directa al cliente"]
+    "skillsTitle": "Skills & Tools",
+    "skills": ["CapCut (dominio total)", "Contenido vertical 9:16", "Ritmo & retención", "Subtítulos potentes", "Atención directa al cliente"]
   },
   "portfolio": {
     "title": "Portafolio",

@@ -15,23 +15,48 @@
   },
   "services": {
     "title": "Services",
-    "subtitle": "Clear packages so you can choose what fits your needs",
-    "basic": {
-      "name": "Basic",
-      "price": "$12 – $15",
-      "desc": "Clean edit of 1 Reel/Short (up to 45s). Precise cuts, basic captions, music or trending audio and simple color correction. Fast delivery."
+    "subtitle": "Choose what you need: a single video or a full package.",
+    "tabSingle": "Single video",
+    "tabPacks": "Packages",
+    "popular": "Popular",
+    "cta": "I want this",
+    "single": {
+      "basic": {
+        "name": "Basic",
+        "price": "$12 – $15",
+        "desc": "1 Reel/Short up to 45s. Clean cuts, basic captions, trending audio and simple color. Fast delivery."
+      },
+      "intermediate": {
+        "name": "Intermediate",
+        "price": "$20 – $25",
+        "desc": "Everything in Basic + zooms, animated text, transitions and retention-focused pacing. Ideal for personal brands."
+      },
+      "advanced": {
+        "name": "Advanced",
+        "price": "$30 – $40",
+        "desc": "Hook + development + CTA, styled captions, light motion, color grading and feedback during the process."
+      }
     },
-    "intermediate": {
-      "name": "Intermediate",
-      "price": "$20 – $25",
-      "desc": "Everything in Basic + dynamic zooms, animated text, polished transitions, overlays and stronger focus on retention pacing. Ideal for personal brands."
-    },
-    "advanced": {
-      "name": "Advanced",
-      "price": "$30 – $40",
-      "desc": "Full premium edit: hook + development + CTA structure, styled captions, light motion graphics, refined color grading and unlimited feedback during the process."
-    },
-    "cta": "I want this package"
+    "packs": {
+      "starter": {
+        "name": "Starter",
+        "price": "$140 – $200",
+        "range": "10 – 15 reels",
+        "desc": "Ideal package to start posting consistently. Same quality standard as single videos, with a better price per piece."
+      },
+      "growth": {
+        "name": "Growth",
+        "price": "$280 – $420",
+        "range": "20 – 30 reels",
+        "desc": "The right balance of volume and quality. Perfect if you post several times a week and want to keep the pace."
+      },
+      "scale": {
+        "name": "Scale",
+        "price": "$400 – $600",
+        "range": "40 – 60 reels",
+        "desc": "Maximum volume at the best cost per reel. Built for creators and brands that need content on an ongoing basis."
+      }
+    }
   },
   "about": {
     "title": "About me",
