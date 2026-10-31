@@ -7,22 +7,22 @@ const projects = [
   {
     id: 1,
     title: '',
-    vimeoId: '1224482836',
+    vimeoId: '1241859011',
   },
   {
     id: 2,
     title: '',
-    vimeoId: '1224482835',
+    vimeoId: '1241859213',
   },
   {
     id: 3,
     title: '',
-    vimeoId: '1224482996',
+    vimeoId: '1241859351',
   },
   {
     id: 4,
     title: '',
-    vimeoId: '1224482997',
+    vimeoId: '1241859627',
   },
 ];
 
@@ -63,11 +63,11 @@ export function Portfolio() {
               <div className="aspect-[9/16] rounded-xl sm:rounded-2xl overflow-hidden border border-border bg-card/50 relative transition-colors duration-300 group-hover:border-accent/30">
                 {project.vimeoId ? (
                   <iframe
-                    src={`https://player.vimeo.com/video/${project.vimeoId}?title=0&byline=0&portrait=0&badge=0&autopause=0`}
+                    src={`https://player.vimeo.com/video/${project.vimeoId}?background=1&autoplay=1&loop=1&muted=1&autopause=0`}
                     title={project.title || `Video ${project.id}`}
                     allow="autoplay; fullscreen; picture-in-picture"
                     allowFullScreen
-                    className="absolute inset-0 w-full h-full"
+                    className="absolute inset-0 w-full h-full pointer-events-none scale-105"
                   />
                 ) : (
                   <div className="absolute inset-0 flex flex-col items-center justify-center p-4 text-center bg-gradient-to-b from-card to-background">
