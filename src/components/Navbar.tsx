@@ -59,14 +59,14 @@ export function Navbar() {
 
           <Link
             href={`/${switchLocale}${pathWithoutLocale}`}
-            className="text-[11px] font-medium px-2.5 py-1 rounded-full border border-border/80 hover:border-accent hover:text-accent transition-colors"
+            className="text-[11px] font-medium px-2.5 py-1 rounded-full border border-control-border hover:border-accent hover:text-accent transition-colors"
           >
             {switchLocale.toUpperCase()}
           </Link>
 
           <a
             href="#contact"
-            className="text-sm font-medium bg-primary text-foreground px-4 py-2 rounded-full hover:bg-secondary hover:shadow-[0_6px_18px_-4px_rgba(78,5,0,0.45)] transition-all duration-300"
+            className="text-sm font-medium bg-primary text-foreground px-4 py-2 rounded-full hover:bg-primary-hover hover:shadow-brand transition-all duration-300"
           >
             {t('cta')}
           </a>
@@ -104,7 +104,7 @@ export function Navbar() {
               <div className="flex items-center gap-3 pt-3 border-t border-border/50 mt-2">
                 <Link
                   href={`/${switchLocale}${pathWithoutLocale}`}
-                  className="text-[11px] font-medium px-2.5 py-1 rounded-full border border-border"
+                  className="text-[11px] font-medium px-2.5 py-1 rounded-full border border-control-border hover:border-accent hover:text-accent transition-colors"
                   onClick={() => setOpen(false)}
                 >
                   {switchLocale.toUpperCase()}
@@ -112,7 +112,7 @@ export function Navbar() {
                 <a
                   href="#contact"
                   onClick={() => setOpen(false)}
-                  className="text-sm font-medium bg-primary text-foreground px-4 py-2 rounded-full"
+                  className="text-sm font-medium bg-primary text-foreground px-4 py-2 rounded-full hover:bg-primary-hover transition-colors"
                 >
                   {t('cta')}
                 </a>

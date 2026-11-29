@@ -109,7 +109,7 @@ export function Portfolio() {
                         className={`absolute bottom-3 right-3 z-20 p-2.5 rounded-full backdrop-blur-md border shadow-lg transition-all duration-200 ${
                           hasAudio
                             ? "bg-accent text-accent-foreground border-accent scale-105"
-                            : "bg-background/80 border-border text-foreground opacity-80 group-hover:opacity-100 hover:scale-105"
+                            : "bg-background/90 border-control-border text-foreground group-hover:border-accent hover:scale-105"
                         }`}
                         onClick={(e) => {
                           e.stopPropagation();
