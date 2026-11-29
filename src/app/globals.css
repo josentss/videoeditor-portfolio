@@ -1,25 +1,35 @@
 @import "tailwindcss";
 
 :root {
-  --background: #0F0A08;
-  --foreground: #F5F0E8;
-  --primary: #4E0500;
-  --secondary: #4E2C00;
-  --accent: #8B6B2A;
-  --muted: #B8A99A;
-  --card: #1A120E;
-  --border: #2A1F18;
+  --background: #100C12;
+  --foreground: #F5EFF5;
+  --primary: #780E65;
+  --primary-hover: #98217D;
+  --secondary: #560E78;
+  --ambient: #780E30;
+  --accent: #D989C8;
+  --accent-foreground: #100C12;
+  --muted: #BFAFBE;
+  --card: #1C1520;
+  --border: #3B2B3A;
+  --control-border: #86617F;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
   --color-secondary: var(--secondary);
+  --color-ambient: var(--ambient);
   --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
   --color-muted: var(--muted);
   --color-card: var(--card);
   --color-border: var(--border);
+  --color-control-border: var(--control-border);
+  --shadow-brand: 0 8px 30px -6px color-mix(in srgb, var(--primary) 55%, transparent);
+  --shadow-featured: 0 0 50px -15px color-mix(in srgb, var(--primary) 40%, transparent);
   --font-display: var(--font-display);
   --font-body: var(--font-body);
 }
@@ -37,6 +47,11 @@ h1, h2, h3, h4, .font-display {
 
 html {
   scroll-behavior: smooth;
+}
+
+a:focus-visible, button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
 }
 
 ::selection {

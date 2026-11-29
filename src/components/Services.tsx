@@ -174,12 +174,12 @@ export function Services() {
                 transition={{ duration: 0.25 }}
                 className={`relative flex flex-col rounded-2xl p-6 sm:p-7 border transition-colors duration-300 ${
                   pkg.featured
-                    ? 'bg-card border-accent/35 shadow-[0_0_50px_-15px_rgba(139,107,42,0.3)]'
-                    : 'bg-card/40 border-border hover:border-secondary/70'
+                    ? 'bg-card border-accent/50 shadow-featured'
+                    : 'bg-card/40 border-border hover:border-accent/45'
                 }`}
               >
                 {pkg.featured && (
-                  <span className="absolute -top-2.5 left-5 text-[10px] font-semibold uppercase tracking-wider bg-accent text-background px-2.5 py-1 rounded-full">
+                  <span className="absolute -top-2.5 left-5 text-[10px] font-semibold uppercase tracking-wider bg-accent text-accent-foreground px-2.5 py-1 rounded-full">
                     {t('popular')}
                   </span>
                 )}
@@ -212,8 +212,8 @@ export function Services() {
                   href="#contact"
                   className={`block text-center text-sm font-medium py-2.5 rounded-full transition-all duration-300 active:scale-[0.98] ${
                     pkg.featured
-                      ? 'bg-primary text-foreground hover:bg-secondary hover:shadow-[0_6px_20px_-4px_rgba(78,5,0,0.45)]'
-                      : 'border border-border hover:border-accent hover:text-accent hover:bg-accent/5'
+                      ? 'bg-primary text-foreground hover:bg-primary-hover hover:shadow-brand'
+                      : 'border border-control-border hover:border-accent hover:text-accent hover:bg-accent/5'
                   }`}
                 >
                   {t('cta')}
